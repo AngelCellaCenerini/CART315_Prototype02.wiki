@@ -9,8 +9,7 @@ CART315 Wiki - Angel CC
 * Any favorite/least favorite moments?
 * If you had to label or assign a genre/category to describe this short prototype, what would it be?
 
-## Design Hypothesis 
-### *After the playtest*
+## *After the playtest* - Design Hypothesis 
 ### Concept 
 Experimenting with the boundaries of game prototyping both in gameplay and visual experiences. The general vision is to attempt to gamify a past dream, trying to see if there's a way to create engagement and interactivity in an arguably passive experience.
 
