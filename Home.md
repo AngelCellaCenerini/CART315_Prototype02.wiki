@@ -1,7 +1,8 @@
 CART315 Wiki - Angel CC
 # Prototype 02
 ## Questions for Playtesters
-* What do you think is the (potential) game about?
+* What do you think is the (potential) game about? 
+* Who do you think you're playing as? You can skip this question if nothing about the avatar stood out to you.
 * Did you find any objectives to complete? Were you expecting any?
 * What did you find the most confusing about the experience?
 * How do you feel about a game with next to no textures? 
@@ -13,14 +14,13 @@ CART315 Wiki - Angel CC
 ### Concept 
 Experimenting with the boundaries of game prototyping both in gameplay and visual experiences. The general vision is to attempt to gamify a past dream, trying to see if there's a way to create engagement and interactivity in an arguably passive experience.
 
-
-Although many mechanics are still missing, this project would gamify the settings of a first date by exaggerating the player's feelings, with different spaces affecting their "health" and overall socialization. For instance, the first floor, where the date is positioned and constantly gazing over, makes the player increasingly anxious, decreasing a hypothetical 'health bar'. By contrast, more private spaces like the current restroom give the player space to breathe and "refill" their energy (admittedly, this will likely not be intuitive without graphic or acoustic indications currently missing). Throughout different spaces/rooms, one can collect interactions to win over (or not) the date.
+In short, your parents are out for the night, leaving you and your younger sister home with the babysitter. Stuff happens.
 
 ### Theories to test
 Through the prototype three main points need to be explored:
-1. Whether the user can recognize the context of a date given a simple scene and few caricatured elements(lanterns, candle, low lights, etc) recreating a certain atmosphere;
-2. Whether the player can identify the restroom as a sort of 'safe heaven' to temporarily escape the date;
-3. Whether the player can make sense of the current objective of the prototype - aka, "collecting interactions" to bring back to the date - without any given instructions, as well as how enjoyable/unpleasant the lack of guidelines can be. 
+1. Experimenting with atmospheres - can lighting and occasional touches of color effectively compensate for textures?
+2. Trying to understand the player's approach and opinion concerning games lacking sophisticated gameplay structures;
+3. Trying to emotionally involve player - probably less feasible in the shorter/simpler format of a prototype.
 
 
 ## Playtesting - Conclusions
