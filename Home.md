@@ -5,9 +5,9 @@ CART315 Wiki - Angel CC
 * Who do you think you're playing as? You can skip this question if nothing about the avatar stood out to you.
 * Did you find any objectives to complete? Were you expecting any?
 * What did you find the most confusing about the experience?
-* How do you feel about the textures/lighting (or lackthereof)? 
+* How do you feel about the textures/lighting (or lack thereof)? 
 * Any favorite/least favorite moments?
-* If you had to label or assign a genre/category to describe this short prototype, what would it be?
+* How smooth did the controls/speed feel?
 
 ## *After the playtest* - Design Hypothesis 
 ### Concept 
