@@ -23,3 +23,7 @@ Through the prototype three main points need to be explored:
 
 
 ## Playtesting - Conclusions
+Important conclusions:
+1. Lighting is everything when it comes to the game's atmosphere, whereas textures, while definitely adding the "wow factor" and to the overall experience, are (arguably) less powerful when evoking emotions. The playtesters clearly understood the intended mood, and next to none minded about the lack of textures.
+2. Short games and lose/absent instructions work only if the objectives are clear/obvious enough - fairly achievable, in other words. Visual cues are a major component of that process. On that note, don't assume that the player will rotate the camera 'wildly' when exploring the scene - particularly high locations become especially easy to miss, thus stopping the user from proceeding in the narrative.
+3. Lighting is powerful. Also, sliding low-poly children are apparently terrifying.
